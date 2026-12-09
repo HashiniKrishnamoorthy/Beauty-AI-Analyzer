@@ -3,10 +3,10 @@ from sqlalchemy import create_engine
 from urllib.parse import quote_plus 
 
 DB_NAME = "beauty_ai_db"
-DB_USER = "root"
-DB_PASSWORD = quote_plus("Hemuhasi@26")
-DB_HOST = "localhost"
-DB_PORT = "3306"
+DB_USER = " "
+DB_PASSWORD = quote_plus(" ")
+DB_HOST = " "
+DB_PORT = " "
 
 # syntax "mysql+pymysql://user:pass@host:port/db", host whom wea are calling 
 engine = create_engine(
