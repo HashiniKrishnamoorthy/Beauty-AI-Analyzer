@@ -166,7 +166,6 @@ python Testing_Services/test_llm_cleaner.py
 
 ## Known issues / next steps
 
-- **DB credentials in source**: `db/mysql_db.py` defines the MySQL settings directly instead of reading the `MYSQL_*` values from `.env`. Load them with `python-dotenv` (`os.getenv`) and add a `.gitignore` containing `.env` and `venv/`.
 - `load_dotenv()` is not called anywhere, so `.env` is not currently loaded automatically.
 - The Tesseract path is Windows-specific; make it configurable via an env var.
 - A new `users` row is created on every analysis; consider looking up by email first (and a unique constraint).
